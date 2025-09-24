@@ -1,0 +1,16 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="canal.fr" tvg-name="Canal+" tvg-logo="https://example.com/canal_plus.png" group-title="General", Canal+
+http://example.com/canal_plus.m3u8
+
+#EXTINF:-1 tvg-id="tf1.fr" tvg-name="TF1" tvg-logo="https://example.com/tf1.png" group-title="General", TF1
+http://example.com/tf1.m3u8
+
+#EXTINF:-1 tvg-id="france2.fr" tvg-name="France 2" tvg-logo="https://example.com/france2.png" group-title="General", France 2
+http://example.com/france2.m3u8
+
+#EXTINF:-1 tvg-id="france3.fr" tvg-name="France 3" tvg-logo="https://example.com/france3.png" group-title="General", France 3
+http://example.com/france3.m3u8
+
+#EXTINF:-1 tvg-id="m6.fr" tvg-name="M6" tvg-logo="https://example.com/m6.png" group-title="General", M6
+http://example.com/m6.m3u8
