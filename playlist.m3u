@@ -14,3 +14,4 @@ http://example.com/france3.m3u8
 
 #EXTINF:-1 tvg-id="m6.fr" tvg-name="M6" tvg-logo="https://example.com/m6.png" group-title="General", M6
 http://example.com/m6.m3u8
+exit
